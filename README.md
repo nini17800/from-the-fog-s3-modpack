@@ -59,7 +59,7 @@ Depuis la v1.7, le vocal en jeu passe par **Simple Voice Chat** (Plasmo Voice a 
 | [From The Fog (by LunarEclipseStudios)](https://www.curseforge.com/minecraft/mc-mods/from-the-fog) | Client + serveur | [Télécharger](https://www.curseforge.com/api/v1/mods/852533/files/4572858/download) |
 | [GeckoLib (by Gecko)](https://www.curseforge.com/minecraft/mc-mods/geckolib) | Client + serveur | [Télécharger](https://www.curseforge.com/api/v1/mods/388172/files/4407241/download) |
 | [Horror Elements mod (by predator97427fr)](https://www.curseforge.com/minecraft/mc-mods/horror-elements-mod) | Client + serveur | [Télécharger](https://www.curseforge.com/api/v1/mods/496520/files/5093445/download) |
-| [Just Enough Items (JEI) (by mezz)](https://www.curseforge.com/minecraft/mc-mods/jei) | Client + serveur | [Télécharger](https://www.curseforge.com/api/v1/mods/238222/files/5106178/download) |
+| [Just Enough Items (JEI) (by mezz)](https://www.curseforge.com/minecraft/mc-mods/jei) | Client + serveur | [Télécharger](https://www.curseforge.com/api/v1/mods/238222/files/8419077/download) |
 | [mickey mouse dweller  (Horror) (by SWKE_)](https://www.curseforge.com/minecraft/mc-mods/mickey-mouse-dweller) | Client + serveur | [Télécharger](https://www.curseforge.com/api/v1/mods/991997/files/5607159/download) |
 | [Mouse Tweaks (by YaLTeR)](https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks) | Client uniquement | [Télécharger](https://www.curseforge.com/api/v1/mods/60089/files/3871353/download) |
 | [Oculus (by Asek3)](https://www.curseforge.com/minecraft/mc-mods/oculus) | Client uniquement | [Télécharger](https://www.curseforge.com/api/v1/mods/581495/files/6020961/download) |
