@@ -1,19 +1,19 @@
 # From The Fog S3 (Ninjaxx) — Modpack client
 
-Modpack d'horreur **Minecraft 1.19.2 / Forge 43.5.1** (54 fichiers : 52 mods + 2 shaders).
+Modpack d'horreur **Minecraft 1.19.2 / Forge 43.5.1** (57 fichiers : 55 mods + 2 shaders).
 
 ## ⚡ Installation en 1 clic (recommandé)
 
 1. Télécharge **[Installer-From-The-Fog.bat](https://github.com/nini17800/from-the-fog-s3-modpack/releases/latest/download/Installer-From-The-Fog.bat)**.
 2. Double-clique dessus (si Windows affiche « Windows a protégé votre ordinateur » : **Informations complémentaires → Exécuter quand même**).
-3. Il télécharge les 52 mods + les shaders + les configs dans `%appdata%\.minecraft`, puis ouvre l'installateur Forge : laisse **Install client** coché → **OK**.
+3. Il télécharge les 55 mods + les shaders + les configs dans `%appdata%\.minecraft`, puis ouvre l'installateur Forge : laisse **Install client** coché → **OK**.
 4. Lance le launcher Minecraft, choisis le profil **forge 1.19.2**, mets 6 Go de RAM, et rejoins le serveur.
 
 > Tes anciens mods ne sont pas supprimés : ils sont déplacés dans `.minecraft\mods_sauvegarde_<date>`.
 ## Installation via l'app CurseForge
 
 1. Installe l'application **[CurseForge](https://www.curseforge.com/download/app)**.
-2. Télécharge **[From-The-Fog-S3-1.7.zip](https://github.com/nini17800/from-the-fog-s3-modpack/raw/main/From-The-Fog-S3-1.7.zip)** (ne le dézippe pas).
+2. Télécharge **[From-The-Fog-S3-1.8.zip](https://github.com/nini17800/from-the-fog-s3-modpack/raw/main/From-The-Fog-S3-1.8.zip)** (ne le dézippe pas).
 3. Dans CurseForge : **Minecraft → Créer un profil personnalisé → Importer** (« Import ») → choisis le zip.
 4. CurseForge télécharge tous les mods tout seul. Clique sur **Jouer**.
 5. Dans Minecraft : **Multijoueur → Ajouter un serveur** → l'adresse que je vous ai envoyée.
@@ -76,7 +76,6 @@ Depuis la v1.7, le vocal en jeu passe par **Simple Voice Chat** (Plasmo Voice a 
 | [Sound Physics Remastered (by henkelmax)](https://www.curseforge.com/minecraft/mc-mods/sound-physics-remastered) | Client uniquement | [Télécharger](https://www.curseforge.com/api/v1/mods/535489/files/5525251/download) |
 | [The ASSIMILATOR [Parasitic Dweller] [Horror] [Creepy] [Terror] [Entity] (by Smoreh)](https://www.curseforge.com/minecraft/mc-mods/the-assimilator-dweller) | Client + serveur | [Télécharger](https://www.curseforge.com/api/v1/mods/996585/files/5233958/download) |
 | [The End of Herobrine (by lgow)](https://www.curseforge.com/minecraft/mc-mods/endofherobrine) | Client + serveur | [Télécharger](https://www.curseforge.com/api/v1/mods/695021/files/4813397/download) |
-| [The Knocker (by M_Productions)](https://www.curseforge.com/minecraft/mc-mods/the-knocker) | Client + serveur | [Télécharger](https://www.curseforge.com/api/v1/mods/1001299/files/5862899/download) |
 | [The Man From The Fog (by M_Productions)](https://www.curseforge.com/minecraft/mc-mods/the-man-from-the-fog) | Client + serveur | [Télécharger](https://www.curseforge.com/api/v1/mods/890565/files/5361337/download) |
 | [The Midnight Lurker (by Voxla)](https://www.curseforge.com/minecraft/mc-mods/the-midnight-lurker) | Client + serveur | [Télécharger](https://www.curseforge.com/api/v1/mods/923133/files/5775472/download) |
 | [The Mimicer (Horror) (by SWKE_)](https://www.curseforge.com/minecraft/mc-mods/the-mimicer) | Client + serveur | [Télécharger](https://www.curseforge.com/api/v1/mods/970277/files/7122500/download) |
@@ -93,6 +92,10 @@ Depuis la v1.7, le vocal en jeu passe par **Simple Voice Chat** (Plasmo Voice a 
 | [Corpse (by henkelmax)](https://www.curseforge.com/minecraft/mc-mods/corpse) | Client + serveur | [Télécharger](https://www.curseforge.com/api/v1/mods/316582/files/5816905/download) |
 | [Simple Voice Chat (by henkelmax)](https://www.curseforge.com/minecraft/mc-mods/simple-voice-chat) | Client + serveur | [Télécharger](https://www.curseforge.com/api/v1/mods/416089/files/9350438/download) |
 | [Mimicked](https://www.curseforge.com/minecraft/mc-mods/mimicked) | Client + serveur | [Télécharger](https://www.curseforge.com/api/v1/mods/1476383/files/8578690/download) |
+| [ModernFix (by embeddedt)](https://www.curseforge.com/minecraft/mc-mods/modernfix) | Client + serveur (optimisation) | [Télécharger](https://www.curseforge.com/api/v1/mods/790626/files/5803581/download) |
+| [FerriteCore (by malte0811)](https://www.curseforge.com/minecraft/mc-mods/ferritecore) | Client + serveur (optimisation) | [Télécharger](https://www.curseforge.com/api/v1/mods/429235/files/4117906/download) |
+| [Entity Culling (by tr7zw)](https://www.curseforge.com/minecraft/mc-mods/entityculling) | Client uniquement (optimisation) | [Télécharger](https://www.curseforge.com/api/v1/mods/448233/files/4404949/download) |
+| [Clumps (by Jaredlll08)](https://www.curseforge.com/minecraft/mc-mods/clumps) | Client + serveur (optimisation) | [Télécharger](https://www.curseforge.com/api/v1/mods/256717/files/4153347/download) |
 
 ---
 Les mods restent la propriété de leurs auteurs : ils ne sont pas hébergés ici, les liens pointent vers CurseForge.

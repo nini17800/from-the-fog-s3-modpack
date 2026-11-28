@@ -1,4 +1,4 @@
-﻿# Installateur client - From The Fog S3 (Ninjaxx) 1.7 - Forge 1.19.2-43.5.1
+﻿# Installateur client - From The Fog S3 (Ninjaxx) 1.8 - Forge 1.19.2-43.5.1
 $ErrorActionPreference = 'Stop'
 $ProgressPreference = 'SilentlyContinue'
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
@@ -40,7 +40,6 @@ $files = @(
     @('1068023','5553983','The Newest Goatman.jar'),
     @('914926','4962513','TrueHerobrine_1.1+1.19.2.jar'),
     @('535489','5525251','sound-physics-remastered-forge-1.19.2-1.4.5.jar'),
-    @('1001299','5862899','the_knocker-1.4.0-forge-1.19.2.jar'),
     @('459701','4171024','catalogue-1.7.0-1.19.2.jar'),
     @('546670','8113552','Essential_1-3-10-9_forge_1-19-2.jar'),
     @('1128697','6155580','000.jar -1.19.2-2.0.jar'),
@@ -62,7 +61,11 @@ $files = @(
     @('531761','4751735','balm-forge-1.19.2-4.6.0.jar'),
     @('316582','5816905','corpse-forge-1.19.2-1.0.17.jar'),
     @('416089','9350438','voicechat-forge-1.19.2-2.6.27.jar'),
-    @('1476383','8578690','mimicked-2.0.3-1.19.2+forge.jar')
+    @('1476383','8578690','mimicked-2.0.3-1.19.2+forge.jar'),
+    @('790626','5803581','modernfix-forge-5.18.1+mc1.19.2.jar'),
+    @('429235','4117906','ferritecore-5.0.3-forge.jar'),
+    @('448233','4404949','entityculling-forge-1.6.1-mc1.19.2.jar'),
+    @('256717','4153347','Clumps-forge-1.19.2-9.0.0+14.jar')
 )
 
 Write-Host ''
@@ -97,7 +100,7 @@ foreach ($f in $files) {
 Write-Host 'Installation des configs...'
 $tmp = Join-Path $env:TEMP ('ftf_' + [guid]::NewGuid())
 New-Item -ItemType Directory -Force $tmp | Out-Null
-Invoke-WebRequest -Uri "$repo/From-The-Fog-S3-1.7.zip" -OutFile "$tmp\pack.zip" -UseBasicParsing
+Invoke-WebRequest -Uri "$repo/From-The-Fog-S3-1.8.zip" -OutFile "$tmp\pack.zip" -UseBasicParsing
 Expand-Archive "$tmp\pack.zip" -DestinationPath "$tmp\x" -Force
 Copy-Item "$tmp\x\overrides\*" $mc -Recurse -Force
 Remove-Item $tmp -Recurse -Force
