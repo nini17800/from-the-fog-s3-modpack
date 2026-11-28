@@ -1,4 +1,4 @@
-﻿# Installateur client - From The Fog S3 (Ninjaxx) 1.6 - Forge 1.19.2-43.5.1
+﻿# Installateur client - From The Fog S3 (Ninjaxx) 1.7 - Forge 1.19.2-43.5.1
 $ErrorActionPreference = 'Stop'
 $ProgressPreference = 'SilentlyContinue'
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
@@ -19,7 +19,6 @@ $files = @(
     @('871755','5336107','exposure-1.19.2-1.6.0-forge.jar'),
     @('1083666','5820413','Shut_Your_Eyes - 1.19.2 - V 2.0.5.jar'),
     @('1013669','5341287','Siren_Head_v1.2.7-1.19.2-Requires_Geckolib.jar'),
-    @('467028','8234905','plasmovoice-forge-1.19.2-2.1.10.jar'),
     @('1300459','7735534','wabbanode-companion-forge-1.19.2-1.0.1.jar'),
     @('970277','7122500','FrankMimicker.jar'),
     @('618298','5870031','sophisticatedcore-1.19.2-0.6.4.730.jar'),
@@ -56,7 +55,14 @@ $files = @(
     @('1028108','6069349','tacz-1.19.2-1.1.4-hotfix-all.jar'),
     @('627557','8123287','ComplementaryReimagined_r5.8.1.zip'),
     @('250398','4050343','Controlling-forge-1.19.2-10.0+7.jar'),
-    @('890565','5361337','The-Man-From-The-Fog-1.3-1.19.2.jar')
+    @('890565','5361337','The-Man-From-The-Fog-1.3-1.19.2.jar'),
+    @('324717','4914105','Jade-1.19.1-forge-8.9.2.jar'),
+    @('263420','9067163','xaerominimap-forge-1.19.2-26.6.0.jar'),
+    @('245755','4943265','waystones-forge-1.19.2-11.4.2.jar'),
+    @('531761','4751735','balm-forge-1.19.2-4.6.0.jar'),
+    @('316582','5816905','corpse-forge-1.19.2-1.0.17.jar'),
+    @('416089','9350438','voicechat-forge-1.19.2-2.6.27.jar'),
+    @('1476383','8578690','mimicked-2.0.3-1.19.2+forge.jar')
 )
 
 Write-Host ''
@@ -91,7 +97,7 @@ foreach ($f in $files) {
 Write-Host 'Installation des configs...'
 $tmp = Join-Path $env:TEMP ('ftf_' + [guid]::NewGuid())
 New-Item -ItemType Directory -Force $tmp | Out-Null
-Invoke-WebRequest -Uri "$repo/From-The-Fog-S3-1.6.zip" -OutFile "$tmp\pack.zip" -UseBasicParsing
+Invoke-WebRequest -Uri "$repo/From-The-Fog-S3-1.7.zip" -OutFile "$tmp\pack.zip" -UseBasicParsing
 Expand-Archive "$tmp\pack.zip" -DestinationPath "$tmp\x" -Force
 Copy-Item "$tmp\x\overrides\*" $mc -Recurse -Force
 Remove-Item $tmp -Recurse -Force

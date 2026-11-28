@@ -1,24 +1,31 @@
 # From The Fog S3 (Ninjaxx) — Modpack client
 
-Modpack d'horreur **Minecraft 1.19.2 / Forge 43.5.1** (48 fichiers : 46 mods + 2 shaders).
+Modpack d'horreur **Minecraft 1.19.2 / Forge 43.5.1** (54 fichiers : 52 mods + 2 shaders).
 
 ## ⚡ Installation en 1 clic (recommandé)
 
 1. Télécharge **[Installer-From-The-Fog.bat](https://github.com/nini17800/from-the-fog-s3-modpack/releases/latest/download/Installer-From-The-Fog.bat)**.
 2. Double-clique dessus (si Windows affiche « Windows a protégé votre ordinateur » : **Informations complémentaires → Exécuter quand même**).
-3. Il télécharge les 46 mods + les shaders + les configs dans `%appdata%\.minecraft`, puis ouvre l'installateur Forge : laisse **Install client** coché → **OK**.
+3. Il télécharge les 52 mods + les shaders + les configs dans `%appdata%\.minecraft`, puis ouvre l'installateur Forge : laisse **Install client** coché → **OK**.
 4. Lance le launcher Minecraft, choisis le profil **forge 1.19.2**, mets 6 Go de RAM, et rejoins le serveur.
 
 > Tes anciens mods ne sont pas supprimés : ils sont déplacés dans `.minecraft\mods_sauvegarde_<date>`.
 ## Installation via l'app CurseForge
 
 1. Installe l'application **[CurseForge](https://www.curseforge.com/download/app)**.
-2. Télécharge **[From-The-Fog-S3-1.6.zip](https://github.com/nini17800/from-the-fog-s3-modpack/raw/main/From-The-Fog-S3-1.6.zip)** (ne le dézippe pas).
+2. Télécharge **[From-The-Fog-S3-1.7.zip](https://github.com/nini17800/from-the-fog-s3-modpack/raw/main/From-The-Fog-S3-1.7.zip)** (ne le dézippe pas).
 3. Dans CurseForge : **Minecraft → Créer un profil personnalisé → Importer** (« Import ») → choisis le zip.
 4. CurseForge télécharge tous les mods tout seul. Clique sur **Jouer**.
 5. Dans Minecraft : **Multijoueur → Ajouter un serveur** → l'adresse que je vous ai envoyée.
 
 > Mets au moins **6 Go de RAM** : CurseForge → Paramètres → Minecraft → Java Settings → Allocated Memory.
+
+## 🎙️ Chat vocal (Simple Voice Chat)
+
+Depuis la v1.7, le vocal en jeu passe par **Simple Voice Chat** (Plasmo Voice a été retiré). Le mod **Mimicked** s'en sert : des monstres peuvent **imiter la voix des joueurs**…
+
+- Touche **V** : menu du vocal (micro, volume). Si elle entre en conflit avec TaCZ, change-la dans Options → Commandes.
+- Le vocal a besoin d'une connexion UDP : rejoins le serveur avec l'adresse **Radmin VPN** que je vous ai envoyée (sinon le jeu marche mais sans voix).
 
 ## Installation manuelle (sans CurseForge)
 
@@ -59,7 +66,6 @@ Modpack d'horreur **Minecraft 1.19.2 / Forge 43.5.1** (48 fichiers : 46 mods + 2
 | [ooo.jar (by EBALIA)](https://www.curseforge.com/minecraft/mc-mods/ooo-jar) | Client + serveur | [Télécharger](https://www.curseforge.com/api/v1/mods/1128697/files/6155580/download) |
 | [Panda's Falling Trees (by ThePandaOliver)](https://www.curseforge.com/minecraft/mc-mods/pandas-falling-trees) | Client + serveur | [Télécharger](https://www.curseforge.com/api/v1/mods/880630/files/6230931/download) |
 | [PandaLib (by ThePandaOliver)](https://www.curseforge.com/minecraft/mc-mods/pandalib) | Client + serveur | [Télécharger](https://www.curseforge.com/api/v1/mods/975460/files/6245103/download) |
-| [Plasmo Voice (by KPidS)](https://www.curseforge.com/minecraft/mc-mods/plasmo-voice) | Client + serveur | [Télécharger](https://www.curseforge.com/api/v1/mods/467028/files/8234905/download) |
 | [Rake: The Arrival (by Zcoper)](https://www.curseforge.com/minecraft/mc-mods/rake-the-arrival) | Client + serveur | [Télécharger](https://www.curseforge.com/api/v1/mods/1058551/files/6680562/download) |
 | [Rubidium (by Asek3)](https://www.curseforge.com/minecraft/mc-mods/rubidium) | Client uniquement | [Télécharger](https://www.curseforge.com/api/v1/mods/574856/files/4763255/download) |
 | [Shut Your Eyes (by Flamc04)](https://www.curseforge.com/minecraft/mc-mods/shut-your-eyes) | Client + serveur | [Télécharger](https://www.curseforge.com/api/v1/mods/1083666/files/5820413/download) |
@@ -80,6 +86,13 @@ Modpack d'horreur **Minecraft 1.19.2 / Forge 43.5.1** (48 fichiers : 46 mods + 2
 | [The Twisted Steve -Creepypasta (by Supergab)](https://www.curseforge.com/minecraft/mc-mods/the-twisted-steve-creepypasta) | Client + serveur | [Télécharger](https://www.curseforge.com/api/v1/mods/1074601/files/5621245/download) |
 | [True Herobrine (by Lord_Of_Crumbs)](https://www.curseforge.com/minecraft/mc-mods/true-herobrine) | Client + serveur | [Télécharger](https://www.curseforge.com/api/v1/mods/914926/files/4962513/download) |
 | [Wabbanode Companion (by wabbamarkus)](https://www.curseforge.com/minecraft/mc-mods/wabbanode-companion) | Client uniquement | [Télécharger](https://www.curseforge.com/api/v1/mods/1300459/files/7735534/download) |
+| [Jade (by Snownee)](https://www.curseforge.com/minecraft/mc-mods/jade) | Client + serveur | [Télécharger](https://www.curseforge.com/api/v1/mods/324717/files/4914105/download) |
+| [Xaero's Minimap (by xaero96)](https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap) | Client (serveur facultatif) | [Télécharger](https://www.curseforge.com/api/v1/mods/263420/files/9067163/download) |
+| [Waystones (by BlayTheNinth)](https://www.curseforge.com/minecraft/mc-mods/waystones) | Client + serveur | [Télécharger](https://www.curseforge.com/api/v1/mods/245755/files/4943265/download) |
+| [Balm (by BlayTheNinth)](https://www.curseforge.com/minecraft/mc-mods/balm) | Client + serveur | [Télécharger](https://www.curseforge.com/api/v1/mods/531761/files/4751735/download) |
+| [Corpse (by henkelmax)](https://www.curseforge.com/minecraft/mc-mods/corpse) | Client + serveur | [Télécharger](https://www.curseforge.com/api/v1/mods/316582/files/5816905/download) |
+| [Simple Voice Chat (by henkelmax)](https://www.curseforge.com/minecraft/mc-mods/simple-voice-chat) | Client + serveur | [Télécharger](https://www.curseforge.com/api/v1/mods/416089/files/9350438/download) |
+| [Mimicked](https://www.curseforge.com/minecraft/mc-mods/mimicked) | Client + serveur | [Télécharger](https://www.curseforge.com/api/v1/mods/1476383/files/8578690/download) |
 
 ---
 Les mods restent la propriété de leurs auteurs : ils ne sont pas hébergés ici, les liens pointent vers CurseForge.
